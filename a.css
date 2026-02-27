@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #9e9e9e;
+    font-family: 'Oswald', sans-serif;
+}
+
+
+/* Главный контейнер */
+
+main {
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+
+/* Универсальное центрирование */
+
+section,
+.nomera,
+.var1,
+.var2,
+.prz {
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* Все карточки заданий */
+
+.a,
+.var1,
+.var2,
+.nom1,
+.nom2,
+.nom3,
+.nom4,
+.nom5,
+.nom6,
+.nom7,
+.nom8,
+.nom9,
+.nom10,
+.nom11,
+.nom12,
+.nom13,
+.nom14,
+.nom15,
+.nom16,
+.nom17,
+.nom18,
+.nom19,
+.nom20,
+.nom21,
+.nom22,
+.nom23,
+.nom24,
+.nom25,
+.pr {
+    background-color: #333333;
+    color: white;
+    padding: 8px;
+    border-radius: 10px;
+    margin-top: 18px;
+}
+
+
+/* Заголовок */
+
+.pos1 {
+    text-align: center;
+    margin: 0;
+}
+
+
+/* Картинки */
+
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 85%;
+    height: auto;
+}
+
+
+/* Тексты */
+
+p {
+    max-width: 85%;
+    margin: 10px auto;
+}
+
+
+/* Инпуты */
+
+input {
+    display: block;
+    margin: 12px auto;
+    width: 85%;
+    max-width: 360px;
+    height: 60px;
+    border-radius: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+
+/* Кнопка */
+
+.pr {
+    cursor: pointer;
+    text-align: center;
+}
+
+.game-btn {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
